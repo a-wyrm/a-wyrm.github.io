@@ -4,6 +4,18 @@
       "year": 2026,
       "items": [
         {
+          "date": "December 2026",
+          "title": "IHS Fellowship Rejected",
+          "description": "",
+          "category": "bad news"
+        },
+        {
+          "date": "December 2026",
+          "title": "CACTUS Presentation",
+          "description": "Presented some upcoming work at CACTUS!",
+          "category": "good news"
+        },
+        {
           "date": "October 2026",
           "title": "CHI Paper Rejected",
           "description": "",
